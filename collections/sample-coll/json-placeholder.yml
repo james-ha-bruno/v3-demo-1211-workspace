@@ -1,0 +1,17 @@
+info:
+  name: json-placeholder
+  type: http
+  seq: 1
+
+http:
+  method: get
+  url: https://jsonplaceholder.typicode.com/posts
+
+runtime:
+  auth: inherit
+
+settings:
+  encodeUrl: false
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

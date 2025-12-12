@@ -1,0 +1,10 @@
+info:
+  name: sample-coll
+opencollection: 1.0.0
+
+request: {}
+bundled: false
+extensions:
+  ignore:
+    - node_modules
+    - .git
