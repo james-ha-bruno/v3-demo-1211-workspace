@@ -1,0 +1,16 @@
+opencollection: 1.0.0
+info:
+  name: demo-1211
+  type: workspace
+
+collections:
+  - name: demo
+    path: collections/demo
+  - name: sample-coll
+    path: collections/sample-coll
+
+specs:
+
+docs: ''
+
+activeEnvironmentUid: hh0kgn000000000000000

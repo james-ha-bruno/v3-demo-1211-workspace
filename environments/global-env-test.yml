@@ -1,0 +1,4 @@
+name: global-env-test
+variables:
+  - name: jamesvar
+    value: "123456"
